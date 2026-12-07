@@ -1,0 +1,124 @@
+
+body {
+  background-color: #000000;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.header {
+  background-color: #0489be;
+  color: white;
+  width: 900px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 28px;
+  box-sizing: border-box;
+}
+
+.header h1 {
+  font-size: 28px;
+  margin: 0;
+}
+
+.header p {
+  font-size: 16px;
+  margin: 0;
+}
+
+/* Main - Cream Box */
+.main {
+  background-color: #f4f3ec;
+  width: 900px;
+  padding: 28px;
+  box-sizing: border-box;
+}
+
+.main h2 {
+  color: #0f2e22;
+  font-size: 32px;
+  margin: 0 0 5px 0;
+}
+
+.main > p {
+  color: #0f2e22;
+  font-size: 16px;
+  margin: 0 0 20px 0;
+}
+
+/* Cards - 3 in a row */
+.cards {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.card {
+  flex: 1;
+  padding: 18px;
+  border-radius: 8px;
+}
+
+.card p {
+  color: #0f2e22;
+  font-size: 16px;
+  margin: 0 0 10px 0;
+}
+
+.card h3 {
+  color: #0f2e22;
+  font-size: 36px;
+  margin: 0;
+}
+
+.card-green {
+  background-color: #c6e7d6;
+}
+
+.card-peach {
+  background-color: #fcd9c2;
+}
+
+.card-purple {
+  background-color: #d8d7f3;
+}
+
+/* Tasks Box - White */
+.tasks {
+  background-color: #ffffff;
+  border: 1px solid #e2e2da;
+  border-radius: 8px;
+  padding: 18px;
+}
+
+.tasks h3 {
+  color: #0f2e22;
+  font-size: 22px;
+  margin: 0 0 15px 0;
+}
+
+/* Table */
+.tasks table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tasks th {
+  background-color: #e6f2e6;
+  color: #0f2e22;
+  text-align: left;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.tasks td {
+  color: #122b21;
+  padding: 10px;
+  font-size: 16px;
+  border-bottom: 1px solid #eee;
+}
